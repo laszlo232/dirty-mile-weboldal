@@ -97,7 +97,8 @@ main:focus { outline: 0; }
 .otthon > .nagy { font-size: clamp(3.4rem, 10vw, 11.5rem); line-height: .98; padding: 0 var(--szel); max-width: none; }
 .hazak { display: grid; grid-template-columns: 38fr 62fr; margin-top: clamp(32px, 4.4vw, 72px); }
 .hazak figure { position: relative; }
-.hazak img { width: 100%; height: clamp(320px, 36vw, 760px); object-fit: cover; }
+.hazak img { width: 100%; height: clamp(320px, 30vw, 760px); object-fit: cover; }
+.hazak .haz1 img { object-position: 70% 50%; }
 .hazak figcaption { position: absolute; left: 0; bottom: 0; background: var(--krem); padding: .3em 1em .1em var(--szel); font-weight: 600; }
 .hazak .haz2 figcaption { padding-left: 1em; }
 
